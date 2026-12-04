@@ -1,0 +1,116 @@
+Отчёт о прогоне автотестов (test_radar.py) — 2026-12-02 20:05
+Команда: python -m unittest -v test_radar
+Python: Python 3.12.3 | pandas 3.0.6 | python-docx 1.2.0 | reportlab 5.0.1
+Примечание: streamlit/plotly в среде прогона не установлены — тесты подставляют двойники; реальный интерфейс Streamlit тестами не покрыт.
+
+test_breast_cancer_queries_and_block ... ok
+test_breast_pipeline_falls_back_to_breast_demo_only ... ok
+test_demo_breast_data_labels_country_and_flags_demo ... ok
+test_novel_adc_is_not_excluded_as_standard_therapy ... ok
+test_trastuzumab_synonyms ... ok
+test_cache_hit_and_disease_separation ... ok
+test_demo_and_user_files_are_not_cached ... ok
+test_identical_slices_have_no_changes ... ok
+test_old_database_is_migrated ... ok
+test_snapshot_roundtrip_and_diff ... ok
+test_all_trials_stopped ... ok
+test_clinical_fields_come_from_the_largest_trial ... ok
+test_has_demo_and_all_demo_are_separate ... ok
+test_latin_name_is_shown_first ... ok
+test_name_variants_of_one_trial_are_not_double_counted ... ok
+test_same_molecule_from_three_countries_merges ... ok
+test_status_is_counted_per_unique_trial ... ok
+test_unrecognised_names_are_dropped ... ok
+test_dossier_docx_demo_warning ... ok
+test_dossier_docx_generates ... ok
+test_dossier_docx_uses_slider_parameters_not_defaults ... ok
+test_executive_summary_pdf ... ok
+test_no_cyrillic_font_means_no_pdf_instead_of_garbage ... ok
+test_chictr_manual_file_counters_and_priority ... ok
+test_ctgov_parsing_and_counters ... ok
+test_japan_failure_returns_empty_frame_with_error ... ok
+test_retry_on_429_but_not_on_400 ... ok
+test_all_demo_and_low_rating_gives_insufficient ... ok
+test_all_stopped_is_still_lowered_priority ... ok
+test_rating_5_or_more_suppresses_the_rule ... ok
+test_real_us_data_beats_demo_from_other_countries ... ok
+test_record_without_all_demo_key_falls_back_to_has_demo ... ok
+test_single_real_trial_is_not_insufficient ... ok
+test_css_injected_and_sidebar_layout ... ok
+test_empty_state_on_first_open ... ok
+test_load_status_badge_after_run ... ok
+test_navigation_when_supported ... ok
+test_radar_page_shows_kpi_cards_not_raw_metrics ... ok
+test_status_badge_without_data_and_with_real_data ... ok
+test_tabs_fallback_when_navigation_missing ... ok
+test_cjk_drug_names ... ok
+test_dose_and_form_stripped ... ok
+test_lu177_variants_merge ... ok
+test_unknown_cjk_gives_empty_key ... ok
+test_dataframe_config ... ok
+test_empty_result_shows_empty_state ... ok
+test_filter_modes ... ok
+test_filter_on_empty_frame_does_not_crash ... ok
+test_old_session_without_all_demo_column_still_works ... ok
+test_radio_fallback_when_no_segmented_control ... ok
+test_search_by_name_and_alias_case_insensitive ... ok
+test_view_columns_have_no_emoji_and_numeric_rating ... ok
+test_ctgov_phases_keep_combined_label ... ok
+test_dates_including_chinese ... ok
+test_phase_text ... ok
+test_split_drugs ... ok
+test_contradiction_between_sources ... ok
+test_counts_and_totals ... ok
+test_empty_source_is_flagged ... ok
+test_approved_penalty ... ok
+test_base_score ... ok
+test_cohort_spec_by_class ... ok
+test_detect_class ... ok
+test_geography_and_multiregion_bonus ... ok
+test_modality_barrier_and_local_production ... ok
+test_not_yet_recruiting_is_not_active ... ok
+test_phase_peak_is_phase_two ... ok
+test_score_is_clamped ... ok
+test_status_penalty_all_vs_partial ... ok
+test_status_penalty_in_recommendation ... ok
+test_zhvnlp_does_not_change_rating ... ok
+test_excel_contains_live_formulas_and_qa ... ok
+test_funnel_is_monotonic ... ok
+test_launch_year_ramp ... ok
+test_parp_base_revenue ... ok
+test_prescription_share_is_capped ... ok
+test_scenarios_are_ordered ... ok
+test_no_fstring_reuses_its_own_quote_char
+Такие f-строки — SyntaxError в Python 3.10–3.11 (поддерживаются только с 3.12). ... ok
+test_no_duplicates_in_list_and_novel_drugs_not_hit ... ok
+test_old_chemo_is_filtered_out_of_the_pipeline_by_default ... ok
+test_old_chemotherapies_are_standard ... ok
+test_config_toml_matches_spec ... ok
+test_css_has_required_rules ... ok
+test_font_not_forced_on_spans_that_carry_icons ... ok
+test_header_is_kept_so_sidebar_can_be_reopened ... ok
+test_inject_calls_markdown_with_style ... ok
+test_accepts ... ok
+test_bordered_container_fallback ... ok
+test_feature_detection ... ok
+test_wide_kwargs_by_signature ... ok
+test_class_pill_short_names_and_white_text ... ok
+test_dynamic_text_is_escaped ... ok
+test_html_is_single_line ... ok
+test_kpi_card_delta_colors ... ok
+test_rating_badge_thresholds ... ok
+test_render_functions_use_unsafe_html ... ok
+test_status_badge_kinds_and_unknown_kind ... ok
+test_barrier_label_is_explained ... ok
+test_comparison_needs_two_molecules ... ok
+test_comparison_table ... ok
+test_default_model_params_match_cohort_spec ... ok
+test_rating_badge_colors ... ok
+test_transparency_badges_for_radiopharm ... ok
+test_transparency_badges_real_molecule_has_source_line ... ok
+test_ui_modules_have_no_py312_only_fstrings ... ok
+
+----------------------------------------------------------------------
+Ran 105 tests in 1.070s
+
+OK
